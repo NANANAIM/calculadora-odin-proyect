@@ -1,0 +1,134 @@
+
+.main-container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+@font-face {
+    font-family: 'Digital-7';
+    src: url('./digital-7.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+html, body {
+    height: 100vh;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: #2b00ff41;
+}
+
+#displayy{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-content: flex-start;
+    width: 90%;
+    max-width: 300px;
+    margin: 30px auto 0 auto;
+    gap: 10px;
+    align-self: center;
+    margin-bottom: 10px;
+
+}
+
+.secondary-display, .main-display {
+    padding: 6px;
+    border-radius: 0.5rem;
+    background: #fff;
+    border-radius: 30px;
+    text-align: end;
+    box-shadow: 0.3125rem 0.3125rem 0 0 #393079 inset;
+}
+
+#secondary-display {
+    min-height: 18px;
+}
+
+#main-display {
+    font-size: 62px;
+    border-radius: 15px;
+    font-family: 'Digital-7', sans-serif;
+}
+
+.calculator {
+    display: flex;
+    flex-direction: column;
+    width: 320px;
+    height: 510px;
+    border-radius: 30px;
+    background: rgb(70, 70, 177);
+    box-shadow: 0.5rem 0.5rem 0rem 0rem #251974;
+}
+
+#buttons-container{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: flex-start; /* o center si prefieres centrado vertical */
+    align-content: flex-start;
+    height: 300px;
+}
+
+.buttons1, .buttons2 {
+    display: flex;
+}
+
+button{
+    height: 60px;
+    width: 60px;
+    border-radius: 10px;
+    box-shadow: 0.3rem 0.3rem 0rem 0rem #454546;
+    font-size: 25px;
+}
+
+.buttons1 {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 10px;
+    width: 200px;
+    justify-content: flex-start;
+    margin-left: 15px;
+}
+
+.buttons2{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 60px;
+    justify-content: flex-end;
+    margin-right: 15px;
+}
+
+#cero{
+    width: 130px;
+}
+
+.add-button,
+.equal-button{
+    height: 95px;
+}
+
+.multiply-button,
+.add-button,
+.equal-button,
+.subtract-button,
+.divide-button{
+    background-color: rgb(252, 142, 53);
+}
+
+.clear-button,
+.delete-button{
+    background-color: rgb(162, 143, 255);
+}
+
